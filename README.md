@@ -1,37 +1,21 @@
 # Đái Chung Hy
 
-AI consultant at 1Office in Ho Chi Minh City, Vietnam. At work I help
-companies put AI tools into everyday operations. Outside of that job I
-design and build small software of my own, and I maintain it in public
-here.
+I build open-source tools in Vietnam for everyday work: evaluating AI agents,
+editing spreadsheets with a review step, and keeping screens private.
 
-## What I am working on
+## Start here
 
-[Glance](https://github.com/daichunghy/Glance) is a screen privacy app
-for macOS, Windows and Linux. It blurs or covers the screen when you
-look away or leave your desk, and it can remind you when your posture
-slips while you work. Everything runs on the device itself: frames are
-processed in memory and never saved or sent anywhere. The macOS build
-is native Swift. Windows and Linux are Python with OpenCV.
+| If you want to… | Project | First step |
+| --- | --- | --- |
+| Evaluate an AI agent on Vietnamese purchase approvals or warehouse handoffs | [VN-SME-Bench](https://github.com/daichunghy/vn-sme-bench) | [Run the offline reference agent](https://github.com/daichunghy/vn-sme-bench/blob/main/docs/WORKFLOW_PLATFORM.md#chạy-lần-đầu) |
+| See what an agent would change in a spreadsheet before it writes | [OpenSheet-AI](https://github.com/daichunghy/opensheet-ai) | [Preview a bundled workbook change](https://github.com/daichunghy/opensheet-ai#install-from-npm) |
+| Hide your screen when you look away or leave your desk | [Glance](https://github.com/daichunghy/Glance) | [Find your platform's setup](https://github.com/daichunghy/Glance#build-and-run) |
+| Check issue links, test evidence, and approvals before PR review | [PatchGate](https://github.com/daichunghy/patchgate) | [Run a local check](https://github.com/daichunghy/patchgate#try-it-locally) |
 
-[contribkit](https://github.com/daichunghy/contribkit) checks a
-repository's contribution rules against a local diff before a pull
-request is opened, so problems show up before a maintainer sees them.
+## Vietnamese design references
 
-[PatchGate](https://github.com/daichunghy/patchgate) checks whether a
-GitHub pull request carries the issue link, CI evidence and approvals
-a repository requires before review.
+- [Vietnam Brand Design Systems](https://github.com/daichunghy/vietnam-brand-design-systems) collects brand palettes, typography, and design tokens. [Preview the gallery locally](https://github.com/daichunghy/vietnam-brand-design-systems/tree/main/gallery).
+- [Vietnamese Traditional Colors and Patterns](https://github.com/daichunghy/vietnamese-traditional-colors-patterns) documents references from Đông Hồ prints, lacquerware, ceramics, textiles, and motifs. [Browse the gallery source](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/tree/main/gallery).
 
-## How I build
-
-I keep the decision making part of a program in small modules with no
-UI, camera or network code in them, so each rule can be unit tested on
-its own. Glance is built that way. Its presence and posture rules live
-in plain Python and Swift files with their own test suites, and the
-three platforms follow one written spec instead of three separate
-guesses.
-
-## Contact
-
-Through GitHub, or via the Glance website:
-https://glance-privacy.vercel.app
+If you run into a problem, open an issue in the relevant repo with what you tried
+and what you expected to happen.
