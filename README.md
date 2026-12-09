@@ -12,6 +12,12 @@ editing spreadsheets with a review step, and keeping screens private.
 | Hide your screen when you look away or leave your desk | [Glance](https://github.com/daichunghy/Glance) | [Find your platform's setup](https://github.com/daichunghy/Glance#build-and-run) |
 | Check issue links, test evidence, and approvals before PR review | [PatchGate](https://github.com/daichunghy/patchgate) | [Run a local check](https://github.com/daichunghy/patchgate#try-it-locally) |
 
+## Selected upstream contributions
+
+- [Pyrite #1794](https://github.com/pyrite-wiki/pyrite/pull/1794) — Fixed inconsistent index-confirm outcomes across CLI, MCP, and REST when a knowledge-base folder or file is unreadable, and made whitespace-only KB names fail before sync.
+- [Musical Match Saga #388](https://github.com/hannahro15/Musical-Match-Saga/pull/388) — Restored nine automated accessibility checks for the home screen, game screen, and modals after accessible-name fixes, removing skipped checks.
+- [gojq #347](https://github.com/itchyny/gojq/pull/347) — Prevented stack overflows from circular module imports by returning a compile error, while preserving valid shared imports.
+
 ## Vietnamese design references
 
 - [Vietnam Brand Design Systems](https://github.com/daichunghy/vietnam-brand-design-systems) collects brand palettes, typography, and design tokens. [Preview the gallery locally](https://github.com/daichunghy/vietnam-brand-design-systems/tree/main/gallery).
