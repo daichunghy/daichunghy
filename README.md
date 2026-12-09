@@ -7,9 +7,9 @@ editing spreadsheets with a review step, and keeping screens private.
 
 | If you want to… | Project | First step |
 | --- | --- | --- |
-| Evaluate an AI agent on Vietnamese purchase approvals or warehouse handoffs | [VN-SME-Bench](https://github.com/daichunghy/vn-sme-bench) | [Run the offline reference agent](https://github.com/daichunghy/vn-sme-bench/blob/main/docs/WORKFLOW_PLATFORM.md#chạy-lần-đầu) |
+| Evaluate an AI agent on Vietnamese purchase approvals or warehouse handoffs | [VN-SME-Bench](https://github.com/daichunghy/vn-sme-bench) | [Compare two offline agents (no API key)](https://github.com/daichunghy/vn-sme-bench#quickstart-catch-a-bad-agent-before-rollout) |
 | See what an agent would change in a spreadsheet before it writes | [OpenSheet-AI](https://github.com/daichunghy/opensheet-ai) | [Preview a bundled workbook change](https://github.com/daichunghy/opensheet-ai#install-from-npm) |
-| Hide your screen when you look away or leave your desk | [Glance](https://github.com/daichunghy/Glance) | [Find your platform's setup](https://github.com/daichunghy/Glance#build-and-run) |
+| Hide your screen when you look away or leave your desk | [Glance](https://github.com/daichunghy/Glance) | [Check downloads and platform limitations](https://github.com/daichunghy/Glance#get-glance) |
 | Check issue links, test evidence, and approvals before PR review | [PatchGate](https://github.com/daichunghy/patchgate) | [Run a local check](https://github.com/daichunghy/patchgate#try-it-locally) |
 
 ## Selected upstream contributions
