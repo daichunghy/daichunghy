@@ -19,3 +19,8 @@ I build open-source tools in Vietnam for spreadsheet workflows, AI agent evaluat
 
 - [Vietnam Brand Design Systems](https://github.com/daichunghy/vietnam-brand-design-systems) — Brand palettes, typography, and design tokens.
 - [Vietnamese Traditional Colors and Patterns](https://github.com/daichunghy/vietnamese-traditional-colors-patterns) — References from prints, lacquerware, ceramics, textiles, and motifs.
+
+## Video and audio certifications
+
+- **Adobe Certified Professional:** Digital Video Using Adobe Premiere Pro (March 2026).
+- **Blackmagic Design Certified User:** The Fairlight Audio Guide to DaVinci Resolve 20 (March 2026).
